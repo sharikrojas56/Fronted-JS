@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/css/style.css">
+<title>Carrito</title>
+
+<style>
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+
+main{
+    flex:1;
+    padding:40px;
+}
+
+/* productos */
+.products{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+/* tarjetas */
+.card{
+    border:1px solid #ccc;
+    padding:15px;
+    border-radius:10px;
+    background:#f9f9f9;
+    transition: transform 0.2s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+/* imagen */
+.image{
+    height:100px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:10px;
+    font-size:40px;
+}
+
+/* botón volver */
+.volver{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    background:#101729;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.volver:hover{
+    background:#2a3361;
+}
+
+/* total */
+.total{
+    margin-top:25px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="/index.html">Inicio</a>
+<a href="/Parte 1 JS/index.html">Prácticas JS</a>
+<a href="/Parte 2 JS/index.html">Sistemas JS</a>
+</nav>
+
+<main>
+
+<h2>Carrito de compra</h2>
+
+<a href="Index.html">
+<button class="volver">Volver al inicio</button>
+</a>
+
+<br><br>
+
+<div id="carrito" class="products"></div>
+
+<h2 class="total">Total: $<span id="total">0</span></h2>
+
+</main>
+
+<footer>
+
+<div class="footer-top">
+<p>© 2026 Proyecto de JavaScript</p>
+
+<div class="footer-links">
+    <a href="/Parte 1 JS/index.html">Prácticas JS</a>
+    <a href="index.html">Inicio</a>
+    <a href="/Parte 2 JS/index.html">Sistemas JS</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>Desarrollado por <strong>Sharik 💤</strong></p>
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

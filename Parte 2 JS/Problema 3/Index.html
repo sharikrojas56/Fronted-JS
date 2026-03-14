@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Institucion</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+<style>
+
+main{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* contenedor */
+.estudiante-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:12px;
+}
+
+/* inputs */
+.estudiante-container input{
+    width:260px;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+/* botones */
+.botones{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.botones button{
+    background:#101729;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    transition:background 0.3s;
+}
+
+.botones button:hover{
+    background:#2a3361;
+}
+
+/* resultado */
+#resultado{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:bold;
+    text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <nav>
+    <a href="/index.html">Inicio</a>
+    <a href="/Parte 1 JS/index.html">Prácticas JS</a>
+    <a href="/Parte 2 JS/index.html">Sistemas JS</a>
+    </nav>
+
+    <main>
+
+    <div class="estudiante-container">
+
+    <h1>Registro de estudiantes</h1>
+
+    <label for="nombre">Nombre y apellido del estudiante:</label>
+    <input type="text" id="nombre" placeholder="ej: Juan Pérez">
+
+    <label for="documento">Documento del estudiante:</label>
+    <input type="text" id="documento" placeholder="ej: 1081199289">
+
+    <label for="edad">Edad del estudiante:</label>
+    <input type="number" id="edad" placeholder="ej: 15">
+
+    <label for="grado">Grado del estudiante:</label>
+    <input type="text" id="grado" placeholder="ej: 10">
+
+    <label for="nota">Nota final del estudiante:</label>
+    <input type="number" id="nota" placeholder="ej: 4.5">
+
+    <div class="botones">
+    <button onclick="registrarEstudiante()">Registrar estudiante</button>
+    <button onclick="consultarInformacion()">Consultar información</button>
+    <button onclick="consultarAprobacion()">Consultar aprobación</button>
+    </div>
+
+    <div id="resultado"></div>
+
+    </div>
+
+    </main>
+
+    <footer>
+
+    <div class="footer-top">
+    <p>© 2026 Proyecto de JavaScript</p>
+
+    <div class="footer-links">
+    <a href="/Parte 1 JS/index.html">Prácticas JS</a>
+    <a href="index.html">Inicio</a>
+    <a href="/Parte 2 JS/index.html">Sistemas JS</a>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+    <p>Desarrollado por <strong>Sharik 💤</strong></p>
+    </div>
+
+    </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

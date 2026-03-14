@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contador de clics</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+<style>
+
+main{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* botón */
+button{
+    background:#101729;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition: background 0.3s;
+}
+
+button:hover{
+    background:#2a3361;
+}
+
+/* contador */
+.contador-texto{
+    font-size:20px;
+    font-weight:bold;
+}
+
+#contador{
+    color:#2a3361;
+    font-size:24px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="/index.html">Inicio</a>
+<a href="/Parte 1 JS/index.html">Prácticas JS</a>
+<a href="/Parte 2 JS/index.html">Sistemas JS</a>
+</nav>
+
+<main>
+
+<!-- Crear un botón que cada vez que se presione aumente un contador.-->
+
+<button onclick="aumentarContador()">Aumentar Contador</button>
+
+<p class="contador-texto">
+Contador: <span id="contador">0</span>
+</p>
+
+</main>
+
+<footer>
+
+<div class="footer-top">
+
+<p>© 2026 Proyecto de JavaScript</p>
+
+<div class="footer-links">
+<a href="/index.html">Inicio</a>
+<a href="/Parte 2 JS/index.html">Sistemas JS</a>
+<a href="/practicas/index.html">Prácticas JS</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>Desarrollado por <strong>Sharik 💤</strong></p>
+</div>
+
+</footer>
+
+<script src="Function.js"></script>
+
+</body>
+</html>

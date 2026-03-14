@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda Tecnologia</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+<style>
+
+main{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* contenedor */
+.tienda-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+}
+
+/* inputs */
+.tienda-container input{
+    width:250px;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+/* botones */
+.botones{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.botones button{
+    background:#101729;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    transition:background 0.3s;
+}
+
+.botones button:hover{
+    background:#2a3361;
+}
+
+/* resultado */
+#resultado{
+    margin-top:10px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <nav>
+    <a href="/index.html">Inicio</a>
+    <a href="/Parte 1 JS/index.html">Prácticas JS</a>
+    <a href="/Parte 2 JS/index.html">Sistemas JS</a>
+    </nav>
+
+    <main>
+
+    <div class="tienda-container">
+
+    <h1>Tienda de tecnología</h1>
+
+    <label for="nombre">Nombre del producto:</label>
+    <input type="text" id="nombre" placeholder="Nombre del producto">
+
+    <label for="precio">Precio del producto:</label>
+    <input type="number" id="precio" placeholder="Precio del producto">
+
+    <label for="cantidad">Cantidad:</label>
+    <input type="number" id="cantidad" placeholder="Cantidad del producto">
+
+    <div class="botones">
+    <button onclick="ingresarProducto()">Agregar producto</button>
+    <button onclick="consultarInformacion()">Consultar información</button>
+    <button onclick="calcularTotal()">Calcular total</button>
+    </div>
+
+    <h3 id="resultado"></h3>
+
+    </div>
+
+    </main>
+
+    <footer>
+
+    <div class="footer-top">
+    <p>© 2026 Proyecto de JavaScript</p>
+
+    <div class="footer-links">
+    <a href="/Parte 1 JS/index.html">Prácticas JS</a>
+    <a href="index.html">Inicio</a>
+    <a href="/Parte 2 JS/index.html">Sistemas JS</a>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+    <p>Desarrollado por <strong>Sharik 💤</strong></p>
+    </div>
+
+    </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

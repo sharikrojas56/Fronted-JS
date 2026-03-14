@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lista de tareas</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+<style>
+
+main{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.lista-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+}
+
+/* input */
+.lista-container input{
+    padding:10px;
+    width:250px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+/* botón */
+.lista-container button{
+    background:#101729;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition: background 0.3s;
+}
+
+.lista-container button:hover{
+    background:#2a3361;
+}
+
+/* lista */
+#listaTareas{
+    list-style:none;
+    padding:0;
+    margin-top:10px;
+    width:250px;
+}
+
+#listaTareas li{
+    background:#f2f2f2;
+    padding:10px;
+    border-radius:6px;
+    margin-bottom:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="/index.html">Inicio</a>
+<a href="/Parte 1 JS/index.html">Prácticas JS</a>
+<a href="/Parte 2 JS/index.html">Sistemas JS</a>
+</nav>
+
+<main>
+
+<div class="lista-container">
+
+<!-- Crear un input y un botón para agregar elementos a una lista. -->
+
+<input type="text" id="tarea" placeholder="Escribir tarea">
+
+<button onclick="agregarTarea()">Agregar</button>
+
+<ul id="listaTareas"></ul>
+
+</div>
+
+</main>
+
+<footer>
+
+<div class="footer-top">
+
+<p>© 2026 Proyecto de JavaScript</p>
+
+<div class="footer-links">
+<a href="/index.html">Inicio</a>
+<a href="/Parte 2 JS/index.html">Sistemas JS</a>
+<a href="/practicas/index.html">Prácticas JS</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>Desarrollado por <strong>Sharik 💤</strong></p>
+</div>
+
+</footer>
+
+<script src="Function.js"></script>
+
+</body>
+</html>

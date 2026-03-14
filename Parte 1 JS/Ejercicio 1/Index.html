@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Aplicaciones y Prácticas JavaScript</title>
+<link rel="stylesheet" href="/css/style.css">
+<style>
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin:0;
+    text-align:center;
+
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+
+main{
+    flex:1;
+    display:flex;
+    flex-direction: column; /* elementos uno debajo del otro */
+    justify-content:center; 
+    align-items:center;     
+    background:#ffffff;
+}
+
+nav{
+    background:#101729;
+    padding:15px;
+    font-size: larger;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+    transition: color 0.3s;
+}
+
+nav a:hover{
+    color:#818dd4;
+}
+
+/* Botón */
+#boton {
+    width: 80%;         
+    max-width: 400px;   
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #222730;
+    color: white;
+    cursor: pointer;
+}
+
+
+#resultado{
+    margin-top:20px;
+    font-size:18px;
+}
+
+
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="/index.html">Inicio</a>
+    <a href="/Parte 1 JS/index.html">Prácticas JS</a>
+    <a href="/Parte 2 JS/index.html">Sistemas JS</a>
+</nav>
+
+<main>
+    <button id="boton" onclick="mostrarMensaje()">Mostrar mensaje</button>
+    <p id="resultado"></p>
+</main>
+
+<footer>
+    <div class="footer-top">
+        <p>© 2026 Proyecto de JavaScript</p>
+        <div class="footer-links">
+            <a href="practicas.html">Prácticas JS</a>
+            <a href="index.html">Inicio</a>
+            <a href="/">Sistemas JS</a>
+            
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>Desarrollado por <strong>Sharik 💤</strong></p>
+    </div>
+</footer>
+
+
+    <script src="Function.js"></script>
+
+
+
+</body>
+</html>

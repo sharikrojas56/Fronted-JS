@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/css/style.css">
+<title>Carrito de compra</title>
+
+<style>
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+
+main{
+    flex:1;
+    padding:40px;
+}
+
+/* productos */
+#Productos{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+    max-width:900px;
+    margin:auto;
+}
+
+/* tarjeta producto */
+.producto{
+    border:1px solid #ccc;
+    padding:15px;
+    border-radius:10px;
+    background:#f9f9f9;
+    transition:transform 0.2s;
+}
+
+.producto:hover{
+    transform:scale(1.05);
+}
+
+/* imagen */
+.producto img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+}
+
+/* botones */
+button{
+    margin-top:10px;
+    padding:8px 12px;
+    cursor:pointer;
+    border:none;
+    background:#101729;
+    color:white;
+    border-radius:6px;
+}
+
+button:hover{
+    background:#2a3361;
+}
+
+/* botón carrito */
+.ir-carrito{
+    margin-top:20px;
+    padding:10px 20px;
+    font-size:16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="/index.html">Inicio</a>
+<a href="/Parte 1 JS/index.html">Prácticas JS</a>
+<a href="/Parte 2 JS/index.html">Sistemas JS</a>
+</nav>
+
+<main>
+
+<h1>Productos</h1>
+
+<div id="Productos">
+
+<div class="producto">
+<img src="img/Camisa.jpg" alt="">
+<p>Camiseta</p>
+<p>$30.000</p>
+<button onclick="agregarCarrito('Camiseta',30000,1,'img/Camisa.jpg')">Agregar al carrito</button>
+</div>
+
+<div class="producto">
+<img src="img/nike.webp" alt="">
+<p>Zapatos Nike</p>
+<p>$70.000</p>
+<button onclick="agregarCarrito('Zapatos Nike',70000,1,'img/nike.webp')">Agregar al carrito</button>
+</div>
+
+<div class="producto">
+<img src="img/Pantalon.png" alt="">
+<p>Pantalones</p>
+<p>$40.000</p>
+<button onclick="agregarCarrito('Pantalones',40000,1,'img/Pantalon.png')">Agregar al carrito</button>
+</div>
+
+<div class="producto">
+<img src="img/traje-niño.png" alt="">
+<p>Traje de baño niño</p>
+<p>$20.000</p>
+<button onclick="agregarCarrito('Traje de baño niño',20000,1,'img/traje-niño.png')">Agregar al carrito</button>
+</div>
+
+<div class="producto">
+<img src="img/medias.webp" alt="">
+<p>Medias</p>
+<p>$20.000</p>
+<button onclick="agregarCarrito('Medias',20000,1,'img/medias.webp')">Agregar al carrito</button>
+</div>
+
+<div class="producto">
+<img src="img/tacones.png" alt="">
+<p>Tacones</p>
+<p>$80.000</p>
+<button onclick="agregarCarrito('Tacones',80000,1,'img/tacones.png')">Agregar al carrito</button>
+</div>
+
+</div>
+
+<br><br>
+
+<a href="Carrito.html">
+<button class="ir-carrito">Ir al carrito</button>
+</a>
+
+</main>
+
+<footer>
+
+<div class="footer-top">
+<p>© 2026 Proyecto de JavaScript</p>
+
+<div class="footer-links">
+    <a href="/Parte 1 JS/index.html">Prácticas JS</a>
+    <a href="index.html">Inicio</a>
+    <a href="/Parte 2 JS/index.html">Sistemas JS</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>Desarrollado por <strong>Sharik 💤</strong></p>
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
